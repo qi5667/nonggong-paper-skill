@@ -1,18 +1,19 @@
 ---
-name: paper
+name: nonggong-paper
 description: >-
-  End-to-end academic manuscript writing, figure/map design, double-column Word
-  typesetting, de-AI scholarly polishing, and adversarial peer-review workflow
-  for Chinese core journals (such as Transactions of the CSAE /《农业工程学报》)
-  and international geoscience/agricultural journals (such as Geoderma, ESSD).
-  Use when drafting a research paper from experiments/code, designing or
-  refining scientific figures, architecture diagrams, or ArcGIS Pro maps,
-  formatting double-column Word manuscripts without blank voids, polishing
-  manuscript prose and abstracts to remove AI style, or conducting strict
-  sentence-by-sentence peer review and revision loops.
+  农工paper：面向《农业工程学报》（Transactions of the CSAE）及地学/农科国际期刊
+  （如 Geoderma、ESSD）的端到端学术论文写作、科研图表与地图设计、双栏 Word 排版、
+  去 AI 味润色及逐句对抗式审稿闭环技能。End-to-end academic manuscript writing,
+  figure/map design, double-column Word typesetting, de-AI scholarly polishing,
+  and adversarial peer-review workflow for Transactions of the CSAE (《农业工程学报》)
+  and geoscience/agricultural journals. Use when drafting a research paper from
+  experiments/code, designing or refining scientific figures, architecture
+  diagrams, or ArcGIS Pro maps, formatting double-column Word manuscripts
+  without blank voids, polishing manuscript prose and abstracts to remove AI
+  style, or conducting strict sentence-by-sentence peer review and revision loops.
 ---
 
-# Academic Paper Production & Review Skill (`paper`)
+# 农工paper — 《农业工程学报》及地学农科论文全流程技能 (`nonggong-paper`)
 
 本技能将理工农科与地学/遥感/机器学习交叉论文的完整打磨流程封装为模块化工作流，覆盖**初稿起草、图表与地图制作、Word 双栏排版、去 AI 化润色、摘要精修与独立审稿闭环**。
 
